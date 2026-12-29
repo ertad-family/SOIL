@@ -3,8 +3,8 @@
  * All URLs and emails should be referenced from here, never hardcoded.
  */
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://soilplatform.org";
-const emailDomain = process.env.NEXT_PUBLIC_EMAIL_DOMAIN || "soilplatform.org";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://soil.ertad.family";
+const emailDomain = process.env.NEXT_PUBLIC_EMAIL_DOMAIN || "ertad.family";
 
 export const siteConfig = {
   /** Main website URL (no trailing slash) */

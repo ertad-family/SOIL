@@ -65,7 +65,7 @@ Key patterns:
 
 ## Questions?
 
-Reach out at community@soilplatform.org or open a discussion on GitHub.
+Reach out at community@ertad.family or open a discussion on GitHub.
 
 ## License
 
