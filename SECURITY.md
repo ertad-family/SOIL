@@ -6,7 +6,7 @@ If you discover a security vulnerability in SOIL, please report it responsibly. 
 
 ### How to Report
 
-Email **security@soilplatform.org** with:
+Email **security@ertad.family** with:
 
 - A description of the vulnerability
 - Steps to reproduce
@@ -24,7 +24,7 @@ Email **security@soilplatform.org** with:
 
 This policy covers:
 
-- The SOIL web application (soilplatform.org)
+- The SOIL web application (soil.ertad.family)
 - API endpoints under the SOIL domain
 - Authentication and authorization flaws
 - Data exposure or leakage
